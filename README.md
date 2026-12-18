@@ -21,7 +21,7 @@ Open to **IT Support, NOC and Junior DevOps** roles in central Israel.
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonwebservices&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?logoColor=white)
 ![ELK Stack](https://img.shields.io/badge/ELK_Stack-005571?logo=elastic&logoColor=white)
 
 ## [fintracker](https://github.com/BilousNikita/fintracker) · Python, SQLite, pytest
