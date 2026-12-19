@@ -24,6 +24,10 @@ Open to **IT Support, NOC and Junior DevOps** roles in central Israel.
 ![AWS](https://img.shields.io/badge/AWS-FF9900?logoColor=white)
 ![ELK Stack](https://img.shields.io/badge/ELK_Stack-005571?logo=elastic&logoColor=white)
 
+## [linux-ops-toolkit](https://github.com/BilousNikita/linux-ops-toolkit) · Bash, Python, systemd
+
+Health checks a NOC engineer runs every day: disk, memory and CPU load against thresholds, systemd service states, and a log scanner that groups repeated errors (300 failed SSH logins become one issue ×300). Nagios-style exit codes, so the scripts plug into cron or monitoring. CI runs ShellCheck, pytest and then the scripts on a real Ubuntu runner.
+
 ## [fintracker](https://github.com/BilousNikita/fintracker) · Python, SQLite, pytest, Docker
 
 I built a finance tracker with a command-line interface and a local web dashboard. Two practical questions shaped the design.
@@ -34,10 +38,6 @@ I built a finance tracker with a command-line interface and a local web dashboar
 It ships with a Dockerfile and docker-compose (non-root user, data in a volume, UI published on localhost only). The [GitHub Actions workflow](https://github.com/BilousNikita/fintracker/blob/main/.github/workflows/tests.yml) runs pytest on Python 3.10, 3.12 and 3.14, then builds and smoke-tests the Docker image.
 
 [Explore the tests](https://github.com/BilousNikita/fintracker/tree/main/tests) · [Try the CLI](https://github.com/BilousNikita/fintracker#usage)
-
-## [linux-ops-toolkit](https://github.com/BilousNikita/linux-ops-toolkit) · Bash, Python, systemd
-
-Health checks a NOC engineer runs every day: disk, memory and CPU load against thresholds, systemd service states, and a log scanner that groups repeated errors (300 failed SSH logins become one issue ×300). Nagios-style exit codes, so the scripts plug into cron or monitoring. CI runs ShellCheck, pytest and then the scripts on a real Ubuntu runner.
 
 ## [DevOps coursework](https://github.com/BilousNikita/devOpsJb) · Python, Bash, YAML
 
