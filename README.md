@@ -1,10 +1,18 @@
 # Nikita Bilous
 
-I build Linux monitoring tools and automate routine checks with Bash and Python. I’m interested in **Junior DevOps, NOC and IT Support** roles in central Israel.
+I build monitoring and alerting setups with Prometheus, Grafana and Docker, and automate routine checks with Bash and Python. I’m interested in **Junior DevOps, NOC and IT Support** roles in central Israel.
 
 [LinkedIn](https://www.linkedin.com/in/nikitabilous/) · Hebrew · English · Russian · Ukrainian
 
 ## Selected projects
+
+### [infrastructure-monitoring-lab](https://github.com/BilousNikita/infrastructure-monitoring-lab) [![CI](https://github.com/BilousNikita/infrastructure-monitoring-lab/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/BilousNikita/infrastructure-monitoring-lab/actions/workflows/ci.yml)
+
+A local monitoring lab with Prometheus, Grafana, Alertmanager, Node Exporter and Blackbox Exporter in Docker Compose. A script breaks things on purpose, alerts arrive in about a minute with a link to the runbook, and each of the six alerts has a runbook.
+
+Testing on Windows, macOS and Linux turned up five real problems, among them false disk alerts from WSL2 and Docker Desktop mounts and a container that ignored SIGTERM as PID 1. Each was fixed in its own pull request and covered by alert rule unit tests. CI checks every config and runs the whole stack end to end.
+
+[Alert rules](https://github.com/BilousNikita/infrastructure-monitoring-lab/tree/main/prometheus/rules) · [Runbooks](https://github.com/BilousNikita/infrastructure-monitoring-lab/tree/main/docs/runbooks) · [CI workflow](https://github.com/BilousNikita/infrastructure-monitoring-lab/blob/main/.github/workflows/ci.yml)
 
 ### [linux-ops-toolkit](https://github.com/BilousNikita/linux-ops-toolkit) [![Linux checks](https://github.com/BilousNikita/linux-ops-toolkit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/BilousNikita/linux-ops-toolkit/actions/workflows/ci.yml)
 
@@ -27,7 +35,8 @@ GitHub Actions runs pytest on Python 3.10, 3.12 and 3.14, then builds and smoke-
 John Bryce labs in Python, Bash and YAML covering file processing, OS interaction and script automation.
 
 ## Tools and training
-
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
