@@ -10,7 +10,7 @@ I build monitoring and alerting setups with Prometheus, Grafana and Docker, and 
 
 A local monitoring lab with Prometheus, Grafana, Alertmanager, Node Exporter and Blackbox Exporter in Docker Compose. A script breaks things on purpose, alerts arrive in about a minute with a link to the runbook, and each of the six alerts has a runbook.
 
-Testing on Windows, macOS and Linux turned up five real problems, among them false disk alerts from WSL2 and Docker Desktop mounts and a container that ignored SIGTERM as PID 1. Each was fixed in its own pull request and covered by alert rule unit tests. CI checks every config and runs the whole stack end to end.
+Testing on Windows, macOS and Linux turned up five real problems, among them false disk alerts from WSL2 and Docker Desktop mounts and a container that ignored SIGTERM as PID 1. Each was fixed through a pull request, and the three false alerts are covered by alert rule unit tests. CI checks every config and runs the whole stack end to end.
 
 [Alert rules](https://github.com/BilousNikita/infrastructure-monitoring-lab/tree/main/prometheus/rules) · [Runbooks](https://github.com/BilousNikita/infrastructure-monitoring-lab/tree/main/docs/runbooks) · [CI workflow](https://github.com/BilousNikita/infrastructure-monitoring-lab/blob/main/.github/workflows/ci.yml)
 
